@@ -155,6 +155,6 @@ export const builds = [
 ];
 
 export const more = [
-  ["Automated Job Application Engine", "It writes and submits job applications for me, from one canonical fact base I confirm myself. Every generated letter is checked by rules and by a second model told to disprove the first; any critical finding blocks it."],
+  ["Job application engine with an anti-fabrication gate", "One canonical fact base I confirm myself. Every generated letter is checked by rules and by a second model told to disprove the first; any critical finding blocks it."],
   ["Wearable signal decoding", "Decoded the raw 100 Hz pulse data from my Hilo blood-pressure band over Bluetooth, engineered my own blood pressure algorithm and reconciled it to the Hilo readings, validated one held-out day at a time."],
 ];
