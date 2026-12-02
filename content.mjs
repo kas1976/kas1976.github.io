@@ -20,7 +20,7 @@ export const hero = {
   role: "Enterprise transformation executive · Hands-on AI builder",
   place: "Zurich, Switzerland",
   lede:
-    "For 25 years I delivered large regulated programmes at UBS, Credit Suisse and Bank of America, often after earlier attempts had stalled. For the last twelve months I have built with AI the same way: rules in code, an independent check on every important number, and a person approving anything that matters.",
+    "For 25 years I have delivered large programmes at large regulated institutions like UBS, Credit Suisse, Bank of America, Deutsche Bank, Morgan Stanley and Hess, often after earlier attempts had stalled. For the last twelve months I have built with AI the same way: rules in code, an independent check on every important number, and a person approving anything that matters.",
 };
 
 export const flagships = [
