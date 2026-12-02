@@ -148,7 +148,7 @@ export const builds = [
     name: "Ay Dios Mio",
     tag: "iOS · watch launcher · local model",
     body:
-      "An iOS app and watch launcher whose only job is to protect a language-app streak.",
+      "An iOS app and watch launcher whose only job is to protect a Duolingo streak.",
     image: "img/aydiosmio.webp",
     alt: "Ay Dios Mio on an iPhone: a 354-day streak and a lesson in progress",
   },

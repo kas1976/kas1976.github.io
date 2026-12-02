@@ -9,7 +9,7 @@ const esc = (s) =>
 const DIM = {
   "img/athena-watch.webp": [1920, 684], "img/hermes-six-ways.webp": [1080, 1350],
   "img/skrimpers-home.webp": [1600, 667], "img/skrimpers-fuel.webp": [1600, 889],
-  "img/pnw-map.webp": [1600, 739], "img/astraeus-sky.webp": [900, 1159], "img/heart-model.webp": [1000, 825], "img/gymigoat-map.webp": [1400, 1050], "img/aydiosmio.webp": [1600, 1000],
+  "img/pnw-map.webp": [1600, 739], "img/astraeus-sky.webp": [900, 1159], "img/heart-model.webp": [1000, 825], "img/gymigoat-map.webp": [1400, 1050], "img/aydiosmio.webp": [1040, 650],
 };
 const wh = (src) => (DIM[src] ? ` width="${DIM[src][0]}" height="${DIM[src][1]}"` : "");
 
