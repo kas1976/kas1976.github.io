@@ -60,27 +60,17 @@ h1 {
 }
 .role { font-size: clamp(16px, 1.5vw, 19px); font-weight: 500; color: var(--ink); margin-top: clamp(24px, 3vw, 40px); }
 .role span { color: var(--muted); font-weight: 400; }
-.lede { font: 400 clamp(20px, 1.85vw, 25px)/1.45 var(--serif); color: var(--body); max-width: 38ch; margin-top: 18px; }
+.lede { grid-column: 1 / -1; font: 400 clamp(21px, 2.2vw, 30px)/1.42 var(--serif); letter-spacing: -.005em; color: var(--ink); margin-top: clamp(40px, 6vw, 80px); padding-top: clamp(28px, 3.4vw, 44px); border-top: 1px solid var(--rule); }
+.roundup { grid-column: 1 / -1; margin-top: 22px; font-size: 15px; font-weight: 500; }
+.roundup a { text-decoration: none; padding: 4px 0; color: var(--bronze); background: linear-gradient(var(--bronze), var(--bronze)) left bottom / 100% 1px no-repeat; }
+.roundup a::after { content: " \2192"; }
 
-.hero-icons { display: grid; grid-template-columns: repeat(3, 1fr); align-items: end; justify-self: end; width: min(100%, 470px); }
-.icon { text-decoration: none; display: block; position: relative; transition: transform .5s var(--ease); }
-.icon img { width: 100%; border-radius: 23%; background: #fff; box-shadow: 0 2px 4px rgba(18,21,29,.10), 0 18px 34px -12px rgba(18,21,29,.38); }
-.icon-athena { transform: rotate(-7deg) translateY(10px); z-index: 1; margin-right: -9%; }
-.icon-hermes { transform: translateY(-34px) scale(1.14); z-index: 2; }
-.icon-skrimpers { transform: rotate(7deg) translateY(10px); z-index: 1; margin-left: -9%; }
-.icon-athena:hover { transform: rotate(-4deg) translateY(0); }
-.icon-hermes:hover { transform: translateY(-44px) scale(1.14); }
-.icon-skrimpers:hover { transform: rotate(4deg) translateY(0); }
-
-.stats {
-  grid-column: 1 / -1; list-style: none; display: grid; grid-template-columns: repeat(4, 1fr);
-  margin-top: clamp(44px, 7vw, 88px); border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule);
-}
-.stats li { padding: 26px 20px 26px 0; display: flex; flex-direction: column; }
-.stats li + li { padding-left: 28px; border-left: 1px solid var(--rule); }
-.stats b { font: 500 clamp(38px, 4.6vw, 62px)/1 var(--serif); font-variation-settings: "opsz" 144; letter-spacing: -.03em; font-variant-numeric: lining-nums; }
-.stats span { font-weight: 600; color: var(--ink); font-size: 15px; margin-top: 12px; }
-.stats small { font-size: 13px; color: var(--muted); }
+.hero-icons { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(14px, 2vw, 28px); justify-self: end; width: min(100%, 480px); }
+.icon { text-decoration: none; display: block; transition: transform .5s var(--ease); }
+.icon img { width: 100%; border-radius: 23%; background: #fff; box-shadow: 0 1px 3px rgba(18,21,29,.10), 0 16px 28px -14px rgba(18,21,29,.38); }
+.icon span { display: block; text-align: center; font: 500 13px/1 var(--sans); color: var(--muted); margin-top: 14px; transition: color .2s; }
+.icon:hover { transform: translateY(-6px); }
+.icon:hover span { color: var(--bronze); }
 
 /* ---------- section headings ---------- */
 .section-label {
@@ -121,7 +111,9 @@ figcaption { font-size: 13px; color: var(--muted); margin-top: 16px; }
 
 /* ---------- also built ---------- */
 .builds { padding: clamp(56px, 8vw, 112px) 0 clamp(72px, 10vw, 136px); border-top: 1px solid var(--rule); }
-.build-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: clamp(36px, 5vw, 64px) clamp(20px, 3vw, 44px); }
+.build-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: clamp(36px, 5vw, 64px) clamp(20px, 3vw, 44px); }
+.build { grid-column: span 2; }
+.build:nth-child(-n+2) { grid-column: span 3; }
 .build img { aspect-ratio: 16 / 10; object-fit: cover; width: 100%; border-radius: 16px; background: var(--night); transition: transform .7s var(--ease); }
 .build:hover img { transform: scale(1.015); }
 .build h3 { font: 500 25px/1.15 var(--serif); letter-spacing: -.01em; color: var(--ink); margin-top: 22px; }
@@ -136,10 +128,10 @@ figcaption { font-size: 13px; color: var(--muted); margin-top: 16px; }
 /* ---------- one entrance, on load ---------- */
 @media screen and (prefers-reduced-motion: no-preference) {
   @keyframes rise { from { opacity: 0; translate: 0 22px; filter: blur(6px); } }
-  @keyframes deal { from { opacity: 0; translate: 0 60px; rotate: 0deg; scale: .9; } }
+  @keyframes deal { from { opacity: 0; translate: 0 40px; } }
   h1 { animation: rise 1.1s var(--ease) both; }
   .role { animation: rise 1.1s var(--ease) .12s both; }
-  .lede { animation: rise 1.1s var(--ease) .2s both; }
+  .lede, .roundup { animation: rise 1.1s var(--ease) .2s both; }
   .icon { animation: deal 1.2s var(--ease) both; }
   .icon-athena { animation-delay: .25s; }
   .icon-hermes { animation-delay: .38s; }
@@ -150,14 +142,11 @@ figcaption { font-size: 13px; color: var(--muted); margin-top: 16px; }
 /* ---------- narrow screens ---------- */
 @media screen and (max-width: 900px) {
   .hero { grid-template-columns: 1fr; }
-  .hero-icons { justify-self: center; width: min(86%, 380px); margin-top: 64px; }
-  .stats { grid-template-columns: 1fr 1fr; border-bottom: 0; }
-  .stats li { padding: 22px 16px 22px 0; border-bottom: 1px solid var(--rule); }
-  .stats li + li { padding-left: 20px; }
-  .stats li:nth-child(3) { padding-left: 0; border-left: 0; }
+  .hero-icons { justify-self: start; width: min(100%, 360px); margin-top: 40px; }
   .flag { grid-template-columns: 1fr; }
   .flag.flip .flag-text { order: 0; }
   .build-grid, .more { grid-template-columns: 1fr; }
+  .build, .build:nth-child(-n+2) { grid-column: auto; }
   .build-grid { gap: 44px; }
 }
 @media screen and (max-width: 520px) {
@@ -179,13 +168,8 @@ figcaption { font-size: 13px; color: var(--muted); margin-top: 16px; }
   .hero-icons { display: none; }
   h1 { font-size: 30pt; line-height: 1; margin: 0 0 1.2mm; }
   .role { font-size: 9.6pt; margin-top: 0; }
-  .lede { font-size: 9.6pt; margin-top: 1.6mm; max-width: none; }
-  .stats { margin-top: 2.4mm; border-bottom: 0; }
-  .stats li { padding: 2mm 3mm 0 0; }
-  .stats li + li { padding-left: 3mm; }
-  .stats b { font-size: 17pt; }
-  .stats span { font-size: 7.8pt; margin-top: .8mm; }
-  .stats small { font-size: 7pt; }
+  .lede { font-size: 9.8pt; margin-top: 2mm; padding-top: 0; border-top: 0; }
+  .roundup { font-size: 7.8pt; margin-top: 1mm; }
   .section-label { font-size: 11pt; margin-bottom: 1.2mm; }
   .flagships { padding: 0; }
   .flag { grid-template-columns: 1.5fr 1fr; gap: 6mm; padding: 1.8mm 0 2.2mm; align-items: start; break-inside: avoid; }

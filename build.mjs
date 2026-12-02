@@ -1,7 +1,7 @@
 // Builds site/index.html from content.mjs. Node >= 22, no packages.
 //   node build.mjs
 import { writeFileSync } from "node:fs";
-import { meta, hero, stats, flagships, builds, more } from "./content.mjs";
+import { meta, hero, flagships, builds, more } from "./content.mjs";
 
 const esc = (s) =>
   String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -9,7 +9,7 @@ const esc = (s) =>
 const DIM = {
   "img/athena-watch.webp": [1920, 684], "img/hermes-six-ways.webp": [1080, 1350],
   "img/skrimpers-home.webp": [1600, 667], "img/skrimpers-fuel.webp": [1600, 889],
-  "img/pnw-map.webp": [1600, 739], "img/astraeus-sky.webp": [900, 1159], "img/heart-model.webp": [1000, 825], "img/gymigoat-map.webp": [1400, 1050],
+  "img/pnw-map.webp": [1600, 739], "img/astraeus-sky.webp": [900, 1159], "img/heart-model.webp": [1000, 825], "img/gymigoat-map.webp": [1400, 1050], "img/aydiosmio.webp": [1600, 1000],
 };
 const wh = (src) => (DIM[src] ? ` width="${DIM[src][0]}" height="${DIM[src][1]}"` : "");
 
@@ -67,7 +67,7 @@ const html = `<!doctype html>
   <nav class="links" aria-label="Elsewhere">
     <a href="${meta.linkedin}">LinkedIn</a>
     <a href="${meta.github}">GitHub</a>
-    <a href="${meta.article}">The article</a>
+    <a href="${meta.article}">12-month AI roundup</a>
     <a href="kevin-steed-ai-portfolio.pdf">PDF</a>
   </nav>
 </header>
@@ -76,14 +76,12 @@ const html = `<!doctype html>
   <div class="hero-text">
     <h1>${esc(hero.name)}</h1>
     <p class="role">${esc(hero.role)} <span>· ${esc(hero.place)}</span></p>
-    <p class="lede">${esc(hero.lede)}</p>
   </div>
   <div class="hero-icons">
-    ${flagships.map((f) => `<a href="#${f.key}" class="icon icon-${f.key}" aria-label="${esc(f.name)}"><img src="${f.logo}" alt="" width="320" height="320"></a>`).join("")}
+    ${flagships.map((f) => `<a href="#${f.key}" class="icon icon-${f.key}" aria-label="${esc(f.name)}"><img src="${f.logo}" alt="" width="320" height="320"><span>${esc(f.name)}</span></a>`).join("")}
   </div>
-  <ul class="stats">
-    ${stats.map((s) => `<li><b>${esc(s.n)}</b><span>${esc(s.u)}</span><small>${esc(s.note)}</small></li>`).join("")}
-  </ul>
+  <p class="lede">${esc(hero.lede)}</p>
+  <p class="roundup"><a href="${meta.article}">Read the 12-month AI roundup</a></p>
 </section>
 
 <section class="flagships">

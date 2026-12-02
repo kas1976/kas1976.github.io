@@ -22,14 +22,6 @@ export const hero = {
     "For 25 years I delivered large regulated programmes at UBS, Credit Suisse and Bank of America, often after earlier attempts had stalled. For the last twelve months I have built with AI the same way: rules in code, an independent check on every important number, and a person approving anything that matters.",
 };
 
-// Figures as published in the article (26 Nov 2026). Estimates are labelled as such.
-export const stats = [
-  { n: "31", u: "projects", note: "in 12 months" },
-  { n: "1.1M", u: "lines of code", note: "incl. tests" },
-  { n: "~150B", u: "tokens", note: "estimate; 86B measured" },
-  { n: "~10×", u: "estimated payback", note: "$50k on $5k of AI" },
-];
-
 export const flagships = [
   {
     key: "athena",
@@ -43,6 +35,7 @@ export const flagships = [
       ["Integrations", "Jira, Gmail, Outlook, Google Calendar, WhatsApp, iMessage, Git, Garmin and a blood-pressure wearable"],
       ["Agents by voice", "Say yes on a walk and a coding agent builds, tests and deploys a fix: $10 budget, 20-minute limit, one explicit yes per job. The first went live eleven minutes after dispatch"],
       ["Controls", "AI proposes, I approve. Changes wait in an approval queue; email can never be approved in one step. The 06:00 brief is built by deterministic code, so it still goes out if the model fails"],
+      ["AI ROI ledger", "Each month Athena books what AI saved or earned against every AI bill. Every closed month since the ledger began in October 2026 has paid for itself"],
     ],
     image: "img/athena-watch.webp",
     alt: "Four Athena screens on a Garmin Fenix 8: the hub, food, today and the robot mower controls",
@@ -119,6 +112,14 @@ export const builds = [
       "Adaptive practice for the Zurich Gymnasium entrance exam: 7,400+ questions across 165 skills, timed mocks and a parent dashboard. In family use.",
     image: "img/gymigoat-map.webp",
     alt: "GymiGoat's mountain map: a trail of stations climbing from the valley to the summit",
+  },
+  {
+    name: "Ay Dios Mio",
+    tag: "iOS · watch launcher · local model",
+    body:
+      "An iOS app and watch launcher whose only job is to protect a language-app streak.",
+    image: "img/aydiosmio.webp",
+    alt: "Ay Dios Mio on an iPhone: a 354-day streak and a lesson in progress",
   },
 ];
 
