@@ -1,7 +1,7 @@
 // Builds site/index.html from content.mjs. Node >= 22, no packages.
 //   node build.mjs
 import { writeFileSync } from "node:fs";
-import { meta, hero, flagships, builds, more } from "./content.mjs";
+import { meta, hero, flagships, systems, builds, more } from "./content.mjs";
 
 const esc = (s) =>
   String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -78,7 +78,7 @@ const html = `<!doctype html>
     <p class="role">${esc(hero.role)} <span>· ${esc(hero.place)}</span></p>
   </div>
   <div class="hero-icons">
-    ${flagships.map((f) => `<a href="#${f.key}" class="icon icon-${f.key}" aria-label="${esc(f.name)}"><img src="${f.logo}" alt="" width="320" height="320"><span>${esc(f.name)}</span></a>`).join("")}
+    ${[...flagships, ...systems].map((f) => `<a href="#${f.key}" class="icon icon-${f.key}" aria-label="${esc(f.name)}"><img src="${f.logo}" alt="" width="320" height="320"><span>${esc(f.name)}</span></a>`).join("")}
   </div>
   <p class="lede">${esc(hero.lede)}</p>
   <p class="roundup"><a href="${meta.article}">Read the 12-month AI roundup</a></p>
@@ -89,7 +89,26 @@ const html = `<!doctype html>
   ${flagships.map(flagship).join("")}
 </section>
 
-<section class="builds page2">
+<section class="duo">
+  <h2 class="section-label">And two that run the work itself</h2>
+  <div class="duo-grid">
+    ${systems
+      .map(
+        (f) => `<article class="sys" id="${f.key}">
+      <header class="flag-head">
+        <img class="logo" src="${f.logo}" alt="${esc(f.name)} app icon" width="64" height="64">
+        <div><h3>${esc(f.name)}</h3><p class="tag">${esc(f.tag)}</p></div>
+      </header>
+      <p class="kicker">${esc(f.kicker)}</p>
+      <p class="body">${esc(f.body)}</p>
+      <dl>${f.points.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>
+    </article>`
+      )
+      .join("")}
+  </div>
+</section>
+
+<section class="builds">
   <h2 class="section-label">Also built</h2>
   <div class="build-grid">
     ${builds

@@ -80,6 +80,36 @@ export const flagships = [
   },
 ];
 
+// Two more systems, shown with their logos and no screenshots (their screens hold live data).
+export const systems = [
+  {
+    key: "daedalus",
+    name: "Daedalus",
+    logo: "img/daedalus-logo.webp",
+    tag: "Built November 2026",
+    kicker: "My venture capital pipeline for evaluating business ideas",
+    body:
+      "I give it an idea in a sentence. It works through nine gates, from what customers complain about and a low, central and high revenue range to a scored investment memo, and for an app on to a test build.",
+    points: [
+      ["Controls", "A run starts only on my yes to a question naming the idea and its cap: $10 a job, $150 an idea. Code does every sum and holds every pass line; models only fill fixed forms"],
+      ["Reach", "Dispatched from Athena by voice, phone or watch, which reports each gate back to me"],
+    ],
+  },
+  {
+    key: "zeus",
+    name: "Zeus",
+    logo: "img/zeus-logo.webp",
+    tag: "Runs locally · makes no model calls",
+    kicker: "My Claude token-efficiency and orchestration layer",
+    body:
+      "One board for every Claude Code session I have open: which are waiting on me and what they asked, which are working, which have agents out, and what each has spent today. I read, reply and approve from one window.",
+    points: [
+      ["Token efficiency", "Sessions are grouped by how warm their prompt cache is, so I can see which are still cheap to continue. Zeus never calls a model itself, so watching costs no tokens"],
+      ["Orchestration", "Start, rename, park and end sessions, and answer their questions and permission prompts, without opening a terminal"],
+    ],
+  },
+];
+
 export const builds = [
   {
     name: "Coastal property screen",
