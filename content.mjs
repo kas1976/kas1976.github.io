@@ -155,6 +155,6 @@ export const builds = [
 ];
 
 export const more = [
-  ["Job-search engine with an anti-fabrication gate", "One canonical fact base I confirm myself. Every generated letter is checked by rules and by a second model told to disprove the first; any critical finding blocks it."],
-  ["Wearable signal decoding", "Decoded a blood-pressure band's raw 100 Hz pulse data over Bluetooth and built my own estimator, validated one held-out day at a time. Labelled a trend, never a clinical reading."],
+  ["Automated Job Application Engine", "One canonical fact base I confirm myself. Every generated letter is checked by rules and by a second model told to disprove the first; any critical finding blocks it."],
+  ["Wearable signal decoding", "Decoded the raw 100 Hz pulse data from my Hilo blood-pressure band over Bluetooth and built my own estimator, validated one held-out day at a time. Labelled a trend, never a clinical reading."],
 ];
