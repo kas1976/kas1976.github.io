@@ -100,7 +100,7 @@ export const builds = [
     name: "Astraeus",
     tag: "Hardware · iOS · Raspberry Pi",
     body:
-      "Remote control for a Celestron telescope, focus motor and camera through a Raspberry Pi: sky map, plate solving, autofocus and image stacking. A Sun-safety interlock refuses to slew near the Sun. Built in about a week.",
+      "Remote control for a Celestron telescope, focus motor and camera through a Raspberry Pi: sky map, plate solving, autofocus and image stacking. A Sun-safety interlock refuses to slew near the Sun.",
     image: "img/astraeus-sky.webp",
     alt: "Astraeus sky view with constellations and Saturn",
   },
@@ -108,31 +108,21 @@ export const builds = [
     name: "3D anatomical model",
     tag: "Medical imaging · education",
     body:
-      "An interactive heart model built from CT and MRI data and an open anatomical atlas, with measured chamber volumes and simulated motion. An educational rendering, never a diagnostic one.",
+      "An interactive heart model built from CT and MRI data and an open anatomical atlas, with measured chamber volumes and simulated motion.",
     image: "img/heart-model.webp",
     alt: "Rendered 3D heart with coronary arteries",
+  },
+  {
+    name: "GymiGoat",
+    tag: "Education · iPhone and iPad app",
+    body:
+      "Adaptive practice for the Zurich Gymnasium entrance exam: 7,400+ questions across 165 skills, timed mocks and a parent dashboard. In family use.",
+    image: "img/gymigoat-map.webp",
+    alt: "GymiGoat's mountain map: a trail of stations climbing from the valley to the summit",
   },
 ];
 
 export const more = [
   ["Job-search engine with an anti-fabrication gate", "One canonical fact base I confirm myself. Every generated letter is checked by rules and by a second model told to disprove the first; any critical finding blocks it."],
   ["Wearable signal decoding", "Decoded a blood-pressure band's raw 100 Hz pulse data over Bluetooth and built my own estimator, validated one held-out day at a time. Labelled a trend, never a clinical reading."],
-  ["Exam-prep app", "Adaptive practice for the Zurich Gymnasium entrance exam: 7,400+ questions across 165 skills, timed mocks and a parent dashboard. In family use."],
-  ["Website audit pipeline", "Crawled 428 agency sites (2,192 pages) and scored them on an 11-point checklist with a local vision model, calibrated against Claude's review."],
-  ["Local-model media", "An eight-minute animated short, with art, voices and lip-sync rendered on open-source models running at home."],
-  ["And the petty ones", "An iOS app and watch launcher whose only job is to protect a language-app streak."],
-];
-
-export const principles = [
-  ["Rules first, AI second", "Code decides what is allowed. Models handle what the rules cannot, and their output is checked."],
-  ["An independent second pass", "Important numbers are recomputed by a separate model or a separate method before I rely on them."],
-  ["Approval at the point of action", "Nothing trades, sends or deploys without an explicit yes, and each system keeps a record of what was decided."],
-  ["Switch it off when it doesn't pay", "I shut down an agent fleet, dropped a fine-tuned model that underperformed and shelved a marketplace when the economics weren't there."],
-];
-
-export const record = [
-  ["$660B", "UBS's first integrated Credit Suisse divisional balance sheet, after five earlier attempts had stalled"],
-  ["$240M", "Credit Suisse CCAR stress-testing IT portfolio, 350+ IT staff, Federal Reserve deliveries"],
-  ["CHF 45M", "Expected-credit-loss programme (CECL, then IFRS 9): taken over mid-flight and delivered ahead of plan"],
-  ["5 in 6", "Google Cloud pilot: five applications migrated in six months, reported to the CIO and COO"],
 ];
