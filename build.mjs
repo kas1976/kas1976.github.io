@@ -81,7 +81,7 @@ const html = `<!doctype html>
     ${[...flagships, ...systems].map((f) => `<a href="#${f.key}" class="icon icon-${f.key}" aria-label="${esc(f.name)}"><img src="${f.logo}" alt="" width="320" height="320"><span>${esc(f.name)}</span></a>`).join("")}
   </div>
   <p class="lede">${esc(hero.lede)}</p>
-  <p class="roundup"><a href="${meta.article}">Read the 12-month AI roundup</a></p>
+  <p class="roundup"><b>${esc(meta.articleTitle)}</b><a href="${meta.article}">Read the 12-month AI roundup</a></p>
 </section>
 
 <section class="flagships">

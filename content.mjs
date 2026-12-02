@@ -10,6 +10,7 @@ export const meta = {
     "Enterprise transformation executive and hands-on AI builder. Systems I designed, built and run every day, and how I keep them honest.",
   linkedin: "https://www.linkedin.com/in/steed-kevin",
   github: "https://github.com/kas1976",
+  articleTitle: "How I created $50k of Value from $5k of AI Token Investments",
   article:
     "https://www.linkedin.com/pulse/12-months-5000-ai-estimated-50000-payback-kevin-steed-bki6e/",
 };
