@@ -92,7 +92,7 @@ export const builds = [
     name: "Coastal property screen",
     tag: "Geospatial · Python",
     body:
-      "About 49,000 waterfront lots and 598 schools in British Columbia, Washington and Oregon, scored on LiDAR relief, tide records, tsunami, landslide and liquefaction zones, schools, crime and tax. Scoring is code, not a model, and a blank is never read as safe.",
+      "About 49,000 waterfront lots and 598 schools in British Columbia, Washington and Oregon, scored on LiDAR relief, tide records, tsunami, landslide and liquefaction zones, schools, crime and tax. Scoring is code, not a model.",
     image: "img/pnw-map.webp",
     alt: "Map of the Salish Sea with scored waterfront lots, school catchments and tsunami zones",
   },
