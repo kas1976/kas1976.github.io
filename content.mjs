@@ -112,10 +112,10 @@ export const systems = [
 
 export const builds = [
   {
-    name: "Coastal property screen",
+    name: "Pacific Northwest property scanner",
     tag: "Geospatial · Python",
     body:
-      "About 49,000 waterfront lots and 598 schools in British Columbia, Washington and Oregon, scored on LiDAR relief, tide records, tsunami, landslide and liquefaction zones, schools, crime and tax. Scoring is code, not a model.",
+      "About 49,000 waterfront lots and 598 schools in British Columbia, Washington and Oregon, scored on LiDAR relief, tide records, tsunami, landslide and liquefaction zones, schools, crime and tax. Scoring is code, not a model. Daily listing alerts flag available properties, and its cost and tax figures feed Hermes for what-if scenarios.",
     image: "img/pnw-map.webp",
     alt: "Map of the Salish Sea with scored waterfront lots, school catchments and tsunami zones",
   },
@@ -123,15 +123,15 @@ export const builds = [
     name: "Astraeus",
     tag: "Hardware · iOS · Raspberry Pi",
     body:
-      "Remote control for a Celestron telescope, focus motor and camera through a Raspberry Pi: sky map, plate solving, autofocus and image stacking. A Sun-safety interlock refuses to slew near the Sun.",
+      "Remote control for a Celestron telescope, focus motor and camera through a Raspberry Pi: sky map, plate solving, autofocus and image stacking. A Sun-safety interlock refuses to slew near the Sun. Athena briefs me on each night's viewing conditions, and on poor nights it serves as a long-range scope for birdwatching and the Alps.",
     image: "img/astraeus-sky.webp",
     alt: "Astraeus sky view with constellations and Saturn",
   },
   {
-    name: "3D anatomical model",
+    name: "3D heart model",
     tag: "Medical imaging · education",
     body:
-      "An interactive heart model built from CT and MRI data and an open anatomical atlas, with measured chamber volumes and simulated motion.",
+      "An interactive heart model built from CT and MRI data and an open anatomical atlas, with measured chamber volumes and simulated motion and sound. A crash course in a discipline that was entirely new to me.",
     image: "img/heart-model.webp",
     alt: "Rendered 3D heart with coronary arteries",
   },
@@ -139,7 +139,7 @@ export const builds = [
     name: "GymiGoat",
     tag: "Education · iPhone and iPad app",
     body:
-      "Adaptive practice for the Zurich Gymnasium entrance exam: 7,400+ questions across 165 skills, timed mocks and a parent dashboard. In family use.",
+      "Adaptive practice for the Zurich Gymnasium entrance exam: 7,400+ questions across 165 skills, timed mocks and a parent dashboard. It covers maths and German from third grade to second-year secondary, and children climb a mountain map earning coins and summit stamps to spend in a reward shop. In family use.",
     image: "img/gymigoat-map.webp",
     alt: "GymiGoat's mountain map: a trail of stations climbing from the valley to the summit",
   },

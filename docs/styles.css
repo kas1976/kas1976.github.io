@@ -200,16 +200,16 @@ figcaption { font-size: 13px; color: var(--muted); margin-top: 16px; }
   .flag-media img { border-radius: 1.2mm; }
   figcaption { font-size: 6.8pt; margin-top: 1mm; }
 
-  .duo { break-before: page; padding: 0 0 5mm; border-top: 0; }
+  .duo { break-before: page; padding: 0 0 3.5mm; border-top: 0; }
   .duo-grid { gap: 7mm; }
   .sys dl div:last-child { border-bottom: 0; }
   .builds { padding: 4mm 0 0; border-top: .2mm solid var(--rule); }
   .section-label { margin-bottom: 3mm; }
-  .build-grid { gap: 7mm 6mm; }
-  .build img { border-radius: 2.4mm; aspect-ratio: 16 / 8.6; }
+  .build-grid { gap: 4.5mm 6mm; }
+  .build img { border-radius: 2.4mm; aspect-ratio: 16 / 7; }
   .build h3 { font-size: 14pt; margin-top: 2.6mm; }
-  .build p:last-child { font-size: 8.6pt; line-height: 1.4; margin-top: 1.2mm; max-width: none; }
-  .more { margin-top: 7mm; padding-top: 5mm; gap: 4mm 6mm; }
-  .more li { font-size: 8.6pt; line-height: 1.4; max-width: none; }
+  .build p:last-child { font-size: 8pt; line-height: 1.34; margin-top: 1mm; max-width: none; }
+  .more { margin-top: 4.5mm; padding-top: 3.5mm; gap: 3mm 6mm; }
+  .more li { font-size: 8pt; line-height: 1.34; max-width: none; }
   .more b { font-size: 11.5pt; margin-bottom: .8mm; }
 }
